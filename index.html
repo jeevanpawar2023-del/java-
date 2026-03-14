@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Experiment No 4B Output</title>
+
+<style>
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 60px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+#output{
+    margin-top:20px;
+    font-size:20px;
+}
+</style>
+
+<script>
+function updateContent(){
+
+    document.getElementById("output").innerHTML =
+    "<h2>Content Updated Successfully</h2>" +
+    "<p>JavaScript DOM manipulation allows dynamic updates without reloading the page!</p>" +
+    "<img src='https://cdn-icons-png.flaticon.com/512/845/845646.png' width='120'>";
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>EXPERIMENT NO 4B OUTPUT</h1>
+
+<p>Click the button to update the content.</p>
+
+<button onclick="updateContent()">Update Content</button>
+
+<div id="output"></div>
+
+</body>
+</html>
